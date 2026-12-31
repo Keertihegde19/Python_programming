@@ -1,0 +1,11 @@
+Enter 3 days sales for Branch 1: 1200 1800 1500
+Enter 3 days sales for Branch 2: 2000 1400 2200
+Enter festival bonus amount: 100
+Sales with Bonus:
+[[1300 1900 1600]
+ [2100 1500 2300]]
+Total Sales per Branch: [4800 5900]
+Average Daily Sales: [1700. 1700. 1950.]
+High Sales (>1500): [1900 1600 2100 2300]
+Branch 1 (Day 1 & Day 3): [1300 1600]
+PS E:\python045-t> 
