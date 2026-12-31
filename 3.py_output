@@ -1,0 +1,15 @@
+PS E:\python045-t> py 3.py
+Enter initial participants: Asha Ravi Kiran
+Enter participant to add: Neha
+Enter participant to remove: Ravi
+Updated List: ['Asha', 'Kiran', 'Neha']
+Enter event name, time, and prize:  Hackathon 10:00AM 5000
+Event: Hackathon at 10:00AM, Prize: Rs 5000
+Enter coding participants: Asha Kiran Manoj
+Enter gaming participants: Asha Kiran Manoj
+In Both Events (Intersection): {'Asha', 'Manoj', 'Kiran'}
+All Participants (Union): {'Manoj', 'Kiran', 'Asha'}
+Enter Asha Round 1 and Round 2 scores: 84 90
+Enter Kiran Round 1 and Round 2 scores: 81 97
+Asha's Round 2 Score: 90
+PS E:\python045-t> 
