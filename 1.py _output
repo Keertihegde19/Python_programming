@@ -1,0 +1,25 @@
+PS E:\python045-t> py 1.py
+enter amount in the account:1000
+Enter the 12-digit card number:927401923846
+enter pin number:1234
+login successful
+Enter the amount to withdraw:600
+withdrawn amount: 600.0
+balance amount: 400.0
+PS E:\python045-t> py 1.py
+enter amount in the account:60000
+Enter the 12-digit card number:927401923846
+enter pin number:1234
+login successful
+Enter the amount to withdraw:80000
+enter valid amount
+PS E:\python045-t> py 1.py
+enter amount in the account:6
+Enter the 12-digit card number:927401923846
+enter pin number:67895
+WRONG PIN
+enter pin number:5734
+WRONG PIN
+enter pin number:35734
+WRONG PIN
+card blocked...:)
