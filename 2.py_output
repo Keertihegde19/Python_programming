@@ -1,13 +1,7 @@
 PS E:\python045-t> py 2.py
-Enter units consumed (space-separated): 30
-Enter number of active months: 12
-High Usage Houses (>300 units): []
-All Bills (Rs): [150]
-Loyalty Points for 12 months: 120
-PS E:\python045-t> py 2.py
-Enter units consumed (space-separated): 12
-Enter number of active months: 6
-High Usage Houses (>300 units): []
-All Bills (Rs): [60]
-Loyalty Points for 6 months: 60
+Enter units consumed (space-separated): 120 350 280 410 190
+Enter number of active months: 3
+High Usage Houses (>300 units): [350, 410]
+All Bills (Rs): [600, 1750, 1400, 2050, 950]
+Loyalty Points for 3 months: 30
 PS E:\python045-t> 
